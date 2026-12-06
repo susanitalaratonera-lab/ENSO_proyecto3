@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+<Name>Practica_TFEA_REE</Name><Title>Práctica TFEA – Análisis de requisitos (REE / MLSoft)</Title>
+<StartDate>2026-11-25T08:00:00</StartDate><FinishDate>2026-12-07T17:00:00</FinishDate>
+<CalendarUID>1</CalendarUID><MinutesPerDay>480</MinutesPerDay><MinutesPerWeek>3360</MinutesPerWeek><DaysPerMonth>30</DaysPerMonth>
+<Calendars><Calendar><UID>1</UID><Name>Práctica (7 días)</Name><IsBaseCalendar>1</IsBaseCalendar><WeekDays>
+<WeekDay><DayType>1</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>2</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>3</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>4</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>5</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>6</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>7</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+</WeekDays></Calendar></Calendars><Tasks>
+<Task><UID>0</UID><ID>0</ID><Name>Practica_TFEA_REE</Name><OutlineLevel>0</OutlineLevel><Summary>1</Summary><Start>2026-11-25T08:00:00</Start><Finish>2026-12-07T17:00:00</Finish></Task>
+<Task><UID>1</UID><ID>1</ID><Name>Práctica TFEA – Análisis de requisitos</Name><WBS>1</WBS><OutlineNumber>1</OutlineNumber><OutlineLevel>1</OutlineLevel><Start>2026-11-25T08:00:00</Start><Finish>2026-12-07T17:00:00</Finish><Duration>PT104H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>1</Summary>
+</Task>
+<Task><UID>2</UID><ID>2</ID><Name>Teoría TFEA y puesta en marcha del grupo</Name><WBS>1.1</WBS><OutlineNumber>1.1</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-11-25T08:00:00</Start><Finish>2026-11-25T17:00:00</Finish><Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-25T08:00:00</ConstraintDate>
+</Task>
+<Task><UID>3</UID><ID>3</ID><Name>Análisis del anexo: ¿por qué y para qué?</Name><WBS>1.2</WBS><OutlineNumber>1.2</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-11-25T08:00:00</Start><Finish>2026-11-26T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-25T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>2</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>4</UID><ID>4</ID><Name>H1 – Solicitud de proyecto</Name><WBS>1.3</WBS><OutlineNumber>1.3</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-11-26T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT48H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>1</Summary>
+</Task>
+<Task><UID>5</UID><ID>5</ID><Name>Descripción y objetivos generales</Name><WBS>1.3.1</WBS><OutlineNumber>1.3.1</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-26T08:00:00</Start><Finish>2026-11-27T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-26T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>3</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>6</UID><ID>6</ID><Name>Preparación del guion de la entrevista</Name><WBS>1.3.2</WBS><OutlineNumber>1.3.2</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-28T08:00:00</Start><Finish>2026-11-29T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-28T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>5</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>7</UID><ID>7</ID><Name>Entrevista con el cliente (agente IA)</Name><WBS>1.3.3</WBS><OutlineNumber>1.3.3</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-11-30T17:00:00</Finish><Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>8</UID><ID>8</ID><Name>Redacción de la solicitud de proyecto</Name><WBS>1.3.4</WBS><OutlineNumber>1.3.4</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>9</UID><ID>9</ID><Name>H2 – Listas TFEA individuales</Name><WBS>1.4</WBS><OutlineNumber>1.4</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>1</Summary>
+</Task>
+<Task><UID>10</UID><ID>10</ID><Name>Listas individuales – Sergio</Name><WBS>1.4.1</WBS><OutlineNumber>1.4.1</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>11</UID><ID>11</ID><Name>Listas individuales – Jordi</Name><WBS>1.4.2</WBS><OutlineNumber>1.4.2</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>12</UID><ID>12</ID><Name>Listas individuales – Xabier</Name><WBS>1.4.3</WBS><OutlineNumber>1.4.3</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>13</UID><ID>13</ID><Name>Listas individuales – Breogán</Name><WBS>1.4.4</WBS><OutlineNumber>1.4.4</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-11-30T08:00:00</Start><Finish>2026-12-01T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>14</UID><ID>14</ID><Name>H3 – Reunión TFEA en clase: lista consensuada</Name><WBS>1.5</WBS><OutlineNumber>1.5</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-12-02T08:00:00</Start><Finish>2026-12-02T08:00:00</Finish><Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>1</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-02T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>10</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>11</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>12</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>15</UID><ID>15</ID><Name>H4 – Miniespecificaciones</Name><WBS>1.6</WBS><OutlineNumber>1.6</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-12-03T08:00:00</Start><Finish>2026-12-04T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>1</Summary>
+</Task>
+<Task><UID>16</UID><ID>16</ID><Name>Miniespecificaciones – Sergio</Name><WBS>1.6.1</WBS><OutlineNumber>1.6.1</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-12-03T08:00:00</Start><Finish>2026-12-04T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-03T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>17</UID><ID>17</ID><Name>Miniespecificaciones – Jordi</Name><WBS>1.6.2</WBS><OutlineNumber>1.6.2</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-12-03T08:00:00</Start><Finish>2026-12-04T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-03T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>18</UID><ID>18</ID><Name>Miniespecificaciones – Xabier</Name><WBS>1.6.3</WBS><OutlineNumber>1.6.3</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-12-03T08:00:00</Start><Finish>2026-12-04T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-03T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>19</UID><ID>19</ID><Name>Miniespecificaciones – Breogán</Name><WBS>1.6.4</WBS><OutlineNumber>1.6.4</OutlineNumber><OutlineLevel>3</OutlineLevel><Start>2026-12-03T08:00:00</Start><Finish>2026-12-04T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-03T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>20</UID><ID>20</ID><Name>H5 – Discusión y refinado de las listas</Name><WBS>1.7</WBS><OutlineNumber>1.7</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-12-05T08:00:00</Start><Finish>2026-12-05T17:00:00</Finish><Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-05T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>16</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>18</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>19</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>21</UID><ID>21</ID><Name>Redacción y revisión de la memoria</Name><WBS>1.8</WBS><OutlineNumber>1.8</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-12-06T08:00:00</Start><Finish>2026-12-07T17:00:00</Finish><Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-06T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>20</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>22</UID><ID>22</ID><Name>Entrega en el aula virtual</Name><WBS>1.9</WBS><OutlineNumber>1.9</OutlineNumber><OutlineLevel>2</OutlineLevel><Start>2026-12-07T08:00:00</Start><Finish>2026-12-07T08:00:00</Finish><Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>1</Milestone><Summary>0</Summary><ConstraintType>4</ConstraintType><ConstraintDate>2026-12-07T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>21</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+</Tasks><Resources>
+<Resource><UID>1</UID><ID>1</ID><Name>Sergio Pérez Merino</Name><Type>1</Type><Group>Director de proyecto / Analista</Group><MaxUnits>1</MaxUnits></Resource>
+<Resource><UID>2</UID><ID>2</ID><Name>Jordi Reichelt Mujico</Name><Type>1</Type><Group>Redactor documental / Analista</Group><MaxUnits>1</MaxUnits></Resource>
+<Resource><UID>3</UID><ID>3</ID><Name>Xabier Pérez Sousa</Name><Type>1</Type><Group>Gestor documental / Analista</Group><MaxUnits>1</MaxUnits></Resource>
+<Resource><UID>4</UID><ID>4</ID><Name>Breogán Piñeiro Gey</Name><Type>1</Type><Group>Responsable de calidad / Analista</Group><MaxUnits>1</MaxUnits></Resource>
+</Resources><Assignments>
+<Assignment><UID>1</UID><TaskUID>2</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>2</UID><TaskUID>2</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>3</UID><TaskUID>2</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>4</UID><TaskUID>2</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>5</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>6</UID><TaskUID>3</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>7</UID><TaskUID>3</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>8</UID><TaskUID>3</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>9</UID><TaskUID>5</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>10</UID><TaskUID>5</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>11</UID><TaskUID>6</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>12</UID><TaskUID>6</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>13</UID><TaskUID>7</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>14</UID><TaskUID>7</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>15</UID><TaskUID>7</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>16</UID><TaskUID>7</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>17</UID><TaskUID>8</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>18</UID><TaskUID>8</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>19</UID><TaskUID>10</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>20</UID><TaskUID>11</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>21</UID><TaskUID>12</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>22</UID><TaskUID>13</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>23</UID><TaskUID>14</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>24</UID><TaskUID>14</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>25</UID><TaskUID>14</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>26</UID><TaskUID>14</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>27</UID><TaskUID>16</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>28</UID><TaskUID>17</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>29</UID><TaskUID>18</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>30</UID><TaskUID>19</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>31</UID><TaskUID>20</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>32</UID><TaskUID>20</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>33</UID><TaskUID>20</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>34</UID><TaskUID>20</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>35</UID><TaskUID>21</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>36</UID><TaskUID>21</TaskUID><ResourceUID>4</ResourceUID><Units>1</Units></Assignment>
+<Assignment><UID>37</UID><TaskUID>22</TaskUID><ResourceUID>3</ResourceUID><Units>1</Units></Assignment>
+</Assignments></Project>
